@@ -1,3 +1,7 @@
+README.md 
+DESIGN.md
+/src/memory/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
